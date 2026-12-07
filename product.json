@@ -1,0 +1,301 @@
+[
+  {
+    "sku": "EL-MOB-001",
+    "name": "Apex Phone 15 Pro",
+    "slug": "apex-phone-15-pro",
+    "description": "Titanium-frame flagship smartphone with 120Hz OLED display, pro triple-camera array, and all-day battery life.",
+    "price": 999,
+    "currency": "USD",
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "ApexTech",
+    "image": "/images/products/mobile.svg",
+    "variants": [
+      { "label": "Color", "options": ["Obsidian Black", "Natural Titanium", "Deep Cobalt"] },
+      { "label": "Storage", "options": ["128GB", "256GB", "512GB"] }
+    ],
+    "stock": 28,
+    "featured": true,
+    "rating": 4.8
+  },
+  {
+    "sku": "EL-MOB-002",
+    "name": "Nova Pixel Air 5G",
+    "slug": "nova-pixel-air-5g",
+    "description": "Ultra-slim 5G smartphone engineered for clean computational photography and instant fast charging.",
+    "price": 699,
+    "currency": "USD",
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Nova",
+    "image": "/images/products/mobile.svg",
+    "variants": [
+      { "label": "Color", "options": ["Sage Mint", "Chalk White", "Graphite"] },
+      { "label": "Storage", "options": ["128GB", "256GB"] }
+    ],
+    "stock": 35,
+    "featured": true,
+    "rating": 4.6
+  },
+  {
+    "sku": "EL-MOB-003",
+    "name": "Pulse Fold Mini",
+    "slug": "pulse-fold-mini",
+    "description": "Compact foldable smartphone with seamless hinge engineering and dual HDR displays.",
+    "price": 1149,
+    "currency": "USD",
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "ApexTech",
+    "image": "/images/products/mobile.svg",
+    "variants": [
+      { "label": "Color", "options": ["Matte Silver", "Midnight Navy"] },
+      { "label": "Storage", "options": ["256GB", "512GB"] }
+    ],
+    "stock": 4,
+    "featured": false,
+    "rating": 4.7
+  },
+  {
+    "sku": "EL-LAP-001",
+    "name": "ZenBook Pro 14 Studio",
+    "slug": "zenbook-pro-14-studio",
+    "description": "CNC-machined aluminum workstation laptop with 12-core silicon, 32GB unified memory, and color-accurate Retina screen.",
+    "price": 1799,
+    "currency": "USD",
+    "category": "electronics",
+    "subCategory": "laptops",
+    "brand": "Velo",
+    "image": "/images/products/laptop.svg",
+    "variants": [
+      { "label": "Finish", "options": ["Space Slate", "Silver"] },
+      { "label": "Memory", "options": ["16GB / 512GB", "32GB / 1TB"] }
+    ],
+    "stock": 16,
+    "featured": true,
+    "rating": 4.9
+  },
+  {
+    "sku": "EL-LAP-002",
+    "name": "AeroLite 13 Ultrabook",
+    "slug": "aerolite-13-ultrabook",
+    "description": "Featherweight 1.05 kg travel laptop delivering silent fanless performance and 18-hour battery runtime.",
+    "price": 1199,
+    "currency": "USD",
+    "category": "electronics",
+    "subCategory": "laptops",
+    "brand": "Velo",
+    "image": "/images/products/laptop.svg",
+    "variants": [
+      { "label": "Finish", "options": ["Starlight", "Ink"] },
+      { "label": "Memory", "options": ["16GB / 512GB", "24GB / 1TB"] }
+    ],
+    "stock": 22,
+    "featured": false,
+    "rating": 4.7
+  },
+  {
+    "sku": "EL-AUD-001",
+    "name": "Studio ANC Wireless Headphones",
+    "slug": "studio-anc-wireless-headphones",
+    "description": "Over-ear adaptive noise-canceling headphones with spatial audio and plush memory-foam ear cushions.",
+    "price": 299,
+    "currency": "USD",
+    "category": "electronics",
+    "subCategory": "audio",
+    "brand": "SonicLab",
+    "image": "/images/products/audio.svg",
+    "variants": [
+      { "label": "Color", "options": ["Charcoal", "Sandstone", "Emerald"] }
+    ],
+    "stock": 44,
+    "featured": true,
+    "rating": 4.8
+  },
+  {
+    "sku": "EL-AUD-002",
+    "name": "Clarity Buds Pro",
+    "slug": "clarity-buds-pro",
+    "description": "Lossless wireless earbuds with multipoint Bluetooth, IPX5 sweat resistance, and pocket wireless charging case.",
+    "price": 179,
+    "currency": "USD",
+    "category": "electronics",
+    "subCategory": "audio",
+    "brand": "SonicLab",
+    "image": "/images/products/audio.svg",
+    "variants": [
+      { "label": "Color", "options": ["Matte Black", "Frost White"] }
+    ],
+    "stock": 52,
+    "featured": false,
+    "rating": 4.5
+  },
+  {
+    "sku": "AP-OUT-001",
+    "name": "All-Weather Tech Shell Jacket",
+    "slug": "all-weather-tech-shell-jacket",
+    "description": "Breathable 3-layer waterproof shell with seam-sealed zippers and articulated sleeves for urban commuting.",
+    "price": 220,
+    "currency": "USD",
+    "category": "apparel",
+    "subCategory": "outerwear",
+    "brand": "AeroWear",
+    "image": "/images/products/outerwear.svg",
+    "variants": [
+      { "label": "Color", "options": ["Pine Green", "Slate Black", "Stone"] },
+      { "label": "Size", "options": ["S", "M", "L", "XL"] }
+    ],
+    "stock": 30,
+    "featured": true,
+    "rating": 4.7
+  },
+  {
+    "sku": "AP-OUT-002",
+    "name": "Merino Everyday Overshirt",
+    "slug": "merino-everyday-overshirt",
+    "description": "Temperature-regulating brushed merino wool overshirt tailored for layering across seasons.",
+    "price": 145,
+    "currency": "USD",
+    "category": "apparel",
+    "subCategory": "outerwear",
+    "brand": "AeroWear",
+    "image": "/images/products/outerwear.svg",
+    "variants": [
+      { "label": "Color", "options": ["Charcoal", "Oatmeal", "Navy"] },
+      { "label": "Size", "options": ["S", "M", "L", "XL"] }
+    ],
+    "stock": 25,
+    "featured": false,
+    "rating": 4.6
+  },
+  {
+    "sku": "AP-FTW-001",
+    "name": "Stride Knit Runner",
+    "slug": "stride-knit-runner",
+    "description": "Lightweight recycled-knit athletic sneaker with responsive dual-density midsole cushioning.",
+    "price": 155,
+    "currency": "USD",
+    "category": "apparel",
+    "subCategory": "footwear",
+    "brand": "AeroWear",
+    "image": "/images/products/footwear.svg",
+    "variants": [
+      { "label": "Color", "options": ["Cloud White", "Obsidian", "Olive"] },
+      { "label": "Size", "options": ["US 8", "US 9", "US 10", "US 11"] }
+    ],
+    "stock": 40,
+    "featured": false,
+    "rating": 4.5
+  },
+  {
+    "sku": "AP-FTW-002",
+    "name": "TrailRidge Weather Boot",
+    "slug": "trailridge-weather-boot",
+    "description": "Full-grain water-resistant leather boot paired with high-traction Vibram rubber lug sole.",
+    "price": 235,
+    "currency": "USD",
+    "category": "apparel",
+    "subCategory": "footwear",
+    "brand": "PeakGear",
+    "image": "/images/products/footwear.svg",
+    "variants": [
+      { "label": "Color", "options": ["Espresso", "Black"] },
+      { "label": "Size", "options": ["US 8", "US 9", "US 10", "US 11"] }
+    ],
+    "stock": 3,
+    "featured": false,
+    "rating": 4.8
+  },
+  {
+    "sku": "HM-LGT-001",
+    "name": "Halo Minimalist Desk Lamp",
+    "slug": "halo-minimalist-desk-lamp",
+    "description": "Anodized aluminum architectural task lamp with stepless dimming and warm-to-daylight color tuning.",
+    "price": 129,
+    "currency": "USD",
+    "category": "home",
+    "subCategory": "lighting",
+    "brand": "Lumina",
+    "image": "/images/products/lighting.svg",
+    "variants": [
+      { "label": "Finish", "options": ["Matte Black", "Brushed Silver", "Champagne"] }
+    ],
+    "stock": 33,
+    "featured": true,
+    "rating": 4.9
+  },
+  {
+    "sku": "HM-WKS-001",
+    "name": "KeyCraft Low-Profile Keyboard",
+    "slug": "keycraft-low-profile-keyboard",
+    "description": "Wireless hot-swappable 75% mechanical keyboard with aluminum top plate and PBT keycaps.",
+    "price": 169,
+    "currency": "USD",
+    "category": "home",
+    "subCategory": "workspace",
+    "brand": "KeyCraft",
+    "image": "/images/products/workspace.svg",
+    "variants": [
+      { "label": "Switch", "options": ["Tactile Brown", "Linear Red", "Silent Banana"] },
+      { "label": "Frame", "options": ["Dark Gray", "Silver"] }
+    ],
+    "stock": 38,
+    "featured": false,
+    "rating": 4.8
+  },
+  {
+    "sku": "HM-WKS-002",
+    "name": "Nordic Felt Desk Mat",
+    "slug": "nordic-felt-desk-mat",
+    "description": "Merino wool felt desk pad with natural cork anti-slip base for crisp acoustic dampening.",
+    "price": 49,
+    "currency": "USD",
+    "category": "home",
+    "subCategory": "workspace",
+    "brand": "Lumina",
+    "image": "/images/products/workspace.svg",
+    "variants": [
+      { "label": "Color", "options": ["Heather Slate", "Warm Charcoal"] },
+      { "label": "Size", "options": ["Medium (70x30cm)", "Large (90x40cm)"] }
+    ],
+    "stock": 60,
+    "featured": false,
+    "rating": 4.6
+  },
+  {
+    "sku": "AC-CRY-001",
+    "name": "PeakGear Transit Backpack 24L",
+    "slug": "peakgear-transit-backpack-24l",
+    "description": "Weatherproof 24L daily backpack with suspended 16-inch laptop sleeve and quick-access side pockets.",
+    "price": 189,
+    "currency": "USD",
+    "category": "accessories",
+    "subCategory": "carry",
+    "brand": "PeakGear",
+    "image": "/images/products/carry.svg",
+    "variants": [
+      { "label": "Color", "options": ["Jet Black", "Coyote Tan", "Deep Sage"] }
+    ],
+    "stock": 27,
+    "featured": false,
+    "rating": 4.9
+  },
+  {
+    "sku": "AC-CRY-002",
+    "name": "Modular Tech Organizer Pouch",
+    "slug": "modular-tech-organizer-pouch",
+    "description": "Accordion-style ballistic nylon pouch engineered to keep chargers, SSDs, and adapters tidy on the move.",
+    "price": 58,
+    "currency": "USD",
+    "category": "accessories",
+    "subCategory": "carry",
+    "brand": "PeakGear",
+    "image": "/images/products/carry.svg",
+    "variants": [
+      { "label": "Color", "options": ["Charcoal", "Midnight Blue"] }
+    ],
+    "stock": 65,
+    "featured": false,
+    "rating": 4.7
+  }
+]
