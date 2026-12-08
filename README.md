@@ -167,22 +167,22 @@ Terminal statuses (`CANCELLED`, `REJECTED`, `RETURNED`, `RETURN_REJECTED`) permi
 ## Screenshots
 
 ### Storefront Home
-![Storefront Home](docs/screenshots/storefront-home.png)
+![Storefront Home](eccom/docs/screenshots/storefront-home.png)
 
 ### Product Catalog & Sidebar Filters
-![Product Catalog](docs/screenshots/storefront-products.png)
+![Product Catalog](eccom/docs/screenshots/storefront-products.png)
 
 ### Product Detail & Verified Reviews
-![Product Detail](docs/screenshots/product-detail.png)
+![Product Detail](eccom/docs/screenshots/product-detail.png)
 
 ### Shopping Cart
-![Shopping Cart](docs/screenshots/cart-page.png)
+![Shopping Cart](eccom/docs/screenshots/cart-page.png)
 
 ### Admin Dashboard
-![Admin Dashboard](docs/screenshots/admin-dashboard.png)
+![Admin Dashboard](eccom/docs/screenshots/admin-dashboard.png)
 
 ### Admin Order Detail & State Machine Controls
-![Admin Order Detail](docs/screenshots/admin-order-detail.png)
+![Admin Order Detail](eccom/docs/screenshots/admin-order-detail.png)
 
 ---
 
