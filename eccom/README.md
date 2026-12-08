@@ -3,7 +3,7 @@
 A full-stack e-commerce storefront and backoffice operations platform built with **Next.js 16 (App Router, TypeScript, Turbopack)**, **MongoDB + Mongoose**, **Auth.js v5**, **Zustand**, **Zod + React Hook Form**, and **Tailwind CSS v4**.
 
 - **Repository:** https://github.com/SaptakBhattacharyya/eccom-with-next-js
-- **Live Demo (Vercel):** _Pending Vercel deployment URL_
+- **Live Demo (Vercel):** https://eccom-ecru.vercel.app/
 
 ---
 
