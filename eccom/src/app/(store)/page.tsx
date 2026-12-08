@@ -36,31 +36,31 @@ async function HomeContent() {
           className="pointer-events-none absolute top-0 right-1/4 h-96 w-96 rounded-full bg-emerald-500/15 blur-3xl"
         />
 
-        <div className="relative mx-auto max-w-7xl px-4 pt-10 pb-10 sm:px-6 lg:px-8 lg:pt-14">
-          <div className="grid items-center gap-10 lg:grid-cols-12">
-            <div className="space-y-5 lg:col-span-6">
+        <div className="relative mx-auto max-w-7xl px-4 pt-6 pb-4 sm:px-6 lg:px-8 lg:pt-8">
+          <div className="grid items-center gap-6 lg:grid-cols-12 lg:gap-8">
+            <div className="space-y-4 lg:col-span-6">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/25 bg-white/5 px-3.5 py-1 text-xs font-medium text-emerald-300">
                 <span aria-hidden="true">&#9733;</span> Modern Store
               </span>
-              <h1 className="text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-[3.35rem]">
+              <h1 className="text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
                 Curated tech, apparel, and studio{" "}
                 <span className="text-emerald-400">essentials.</span>
               </h1>
-              <p className="max-w-xl text-base leading-relaxed text-slate-300">
+              <p className="max-w-xl text-sm leading-relaxed text-slate-300 sm:text-base">
                 Explore thoughtfully engineered gear backed by real-time
                 inventory, verified customer reviews, and Cash on Delivery
                 checkout.
               </p>
-              <div className="flex flex-wrap items-center gap-3.5 pt-2">
+              <div className="flex flex-wrap items-center gap-3.5 pt-1">
                 <Link
                   href="/products"
-                  className="rounded-full bg-[#1C7C4E] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-emerald-600"
+                  className="rounded-full bg-[#1C7C4E] px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-600"
                 >
                   Shop All Products &rarr;
                 </Link>
                 <Link
                   href="/categories"
-                  className="rounded-full border border-white/25 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+                  className="rounded-full border border-white/25 bg-white/5 px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white/10"
                 >
                   Browse Categories
                 </Link>
@@ -68,16 +68,16 @@ async function HomeContent() {
             </div>
 
             <div className="relative flex justify-center lg:col-span-6 lg:justify-end">
-              <div className="relative w-full max-w-lg">
+              <div className="relative w-full max-w-md">
                 <Image
                   src="/images/products/hero-headphones.jpg"
                   alt="Studio ANC Wireless Headphones on slate pedestal"
                   width={680}
-                  height={500}
+                  height={480}
                   priority
-                  className="h-72 w-full rounded-2xl object-cover shadow-2xl sm:h-88 [mask-image:radial-gradient(ellipse_at_center,black_62%,transparent_100%)]"
+                  className="h-60 w-full rounded-2xl object-cover shadow-2xl sm:h-72 [mask-image:radial-gradient(ellipse_at_center,black_62%,transparent_100%)]"
                 />
-                <div className="absolute top-5 right-4 rounded-xl border border-white/15 bg-[#0B1712]/80 px-3.5 py-2 backdrop-blur-md">
+                <div className="absolute top-4 right-4 rounded-xl border border-white/15 bg-[#0B1712]/80 px-3 py-1.5 backdrop-blur-md">
                   <p className="flex items-center gap-1.5 text-xs font-semibold text-emerald-300">
                     <span className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-400" />
                     Premium Quality
@@ -90,7 +90,7 @@ async function HomeContent() {
             </div>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-4 border-t border-white/10 pt-6 text-xs text-slate-300 sm:grid-cols-3">
+          <div className="mt-6 grid grid-cols-1 gap-4 border-t border-white/10 pt-4 text-xs text-slate-300 sm:grid-cols-3">
             <div className="flex items-center justify-center gap-3 sm:justify-start">
               <span className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/15 bg-white/5 text-emerald-300">
                 &#10003;
@@ -123,15 +123,15 @@ async function HomeContent() {
 
         <svg
           aria-hidden="true"
-          viewBox="0 0 1440 56"
+          viewBox="0 0 1440 120"
           preserveAspectRatio="none"
-          className="block h-10 w-full fill-[#FAF7F2] sm:h-14"
+          className="block h-16 w-full fill-[#FAF7F2] sm:h-24"
         >
-          <path d="M0,12 C420,56 1020,0 1440,36 L1440,56 L0,56 Z" />
+          <path d="M0,12 C320,96 680,14 1080,84 C1260,115 1380,98 1440,68 L1440,120 L0,120 Z" />
         </svg>
       </section>
 
-      <div className="mx-auto max-w-7xl space-y-16 px-4 pt-6 pb-16 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl space-y-16 px-4 pt-2 pb-16 sm:px-6 lg:px-8">
         <section>
           <div className="mb-6 flex items-end justify-between">
             <div>
