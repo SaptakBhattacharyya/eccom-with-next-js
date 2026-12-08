@@ -47,14 +47,14 @@ async function HomeContent() {
             </div>
           </div>
 
-          <div className="flex items-center justify-center rounded-2xl border border-white/15 bg-white/5 p-8 backdrop-blur-sm">
+          <div className="relative overflow-hidden rounded-2xl border border-white/15 bg-[#0E1F18] shadow-2xl">
             <Image
-              src="/images/logo.svg"
-              alt="Eccom brand emblem"
-              width={112}
-              height={112}
+              src="/images/products/hero-headphones.jpg"
+              alt="Studio ANC Wireless Headphones featured hardware"
+              width={360}
+              height={280}
               priority
-              className="h-28 w-28 rounded-2xl"
+              className="h-60 w-80 object-cover"
             />
           </div>
         </div>
@@ -112,25 +112,25 @@ async function HomeContent() {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {meta.categories.map((cat) => {
             const catImgMap: Record<string, string> = {
-              accessories: "/images/products/carry.svg",
-              apparel: "/images/products/outerwear.svg",
-              electronics: "/images/products/audio.svg",
-              home: "/images/products/lighting.svg",
+              accessories: "/images/products/peakgear-transit-backpack-24l.jpg",
+              apparel: "/images/products/all-weather-tech-shell-jacket.jpg",
+              electronics: "/images/products/studio-anc-wireless-headphones.jpg",
+              home: "/images/products/halo-minimalist-desk-lamp.jpg",
             };
-            const catImg = catImgMap[cat.slug] ?? "/images/products/workspace.svg";
+            const catImg = catImgMap[cat.slug] ?? "/images/products/keycraft-low-profile-keyboard.jpg";
             return (
               <div
                 key={cat.slug}
-                className="group flex flex-col justify-between rounded-2xl border border-[#E6DFD3] bg-[#EFEAE0]/70 p-5 transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-md"
+                className="group flex flex-col justify-between rounded-2xl border border-[#E6DFD3] bg-[#EFEAE0]/70 p-4 transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-md"
               >
                 <div>
-                  <div className="mb-4 flex h-28 items-center justify-center rounded-xl bg-white/80 p-3">
+                  <div className="mb-3.5 overflow-hidden rounded-xl bg-white">
                     <Image
                       src={catImg}
                       alt={cat.slug}
-                      width={96}
-                      height={96}
-                      className="h-20 w-20 object-contain transition-transform duration-300 group-hover:scale-105"
+                      width={320}
+                      height={200}
+                      className="h-32 w-full object-cover transition-transform duration-300 group-hover:scale-105"
                     />
                   </div>
                   <div className="flex items-center justify-between">

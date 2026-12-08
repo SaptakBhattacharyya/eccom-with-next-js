@@ -9,10 +9,24 @@
     "category": "electronics",
     "subCategory": "mobile",
     "brand": "ApexTech",
-    "image": "/images/products/mobile.svg",
+    "image": "/images/products/apex-phone-15-pro.jpg",
     "variants": [
-      { "label": "Color", "options": ["Obsidian Black", "Natural Titanium", "Deep Cobalt"] },
-      { "label": "Storage", "options": ["128GB", "256GB", "512GB"] }
+      {
+        "label": "Color",
+        "options": [
+          "Obsidian Black",
+          "Natural Titanium",
+          "Deep Cobalt"
+        ]
+      },
+      {
+        "label": "Storage",
+        "options": [
+          "128GB",
+          "256GB",
+          "512GB"
+        ]
+      }
     ],
     "stock": 28,
     "featured": true,
@@ -28,10 +42,23 @@
     "category": "electronics",
     "subCategory": "mobile",
     "brand": "Nova",
-    "image": "/images/products/mobile.svg",
+    "image": "/images/products/nova-pixel-air-5g.jpg",
     "variants": [
-      { "label": "Color", "options": ["Sage Mint", "Chalk White", "Graphite"] },
-      { "label": "Storage", "options": ["128GB", "256GB"] }
+      {
+        "label": "Color",
+        "options": [
+          "Sage Mint",
+          "Chalk White",
+          "Graphite"
+        ]
+      },
+      {
+        "label": "Storage",
+        "options": [
+          "128GB",
+          "256GB"
+        ]
+      }
     ],
     "stock": 35,
     "featured": true,
@@ -47,10 +74,22 @@
     "category": "electronics",
     "subCategory": "mobile",
     "brand": "ApexTech",
-    "image": "/images/products/mobile.svg",
+    "image": "/images/products/pulse-fold-mini.jpg",
     "variants": [
-      { "label": "Color", "options": ["Matte Silver", "Midnight Navy"] },
-      { "label": "Storage", "options": ["256GB", "512GB"] }
+      {
+        "label": "Color",
+        "options": [
+          "Matte Silver",
+          "Midnight Navy"
+        ]
+      },
+      {
+        "label": "Storage",
+        "options": [
+          "256GB",
+          "512GB"
+        ]
+      }
     ],
     "stock": 4,
     "featured": false,
@@ -66,10 +105,22 @@
     "category": "electronics",
     "subCategory": "laptops",
     "brand": "Velo",
-    "image": "/images/products/laptop.svg",
+    "image": "/images/products/zenbook-pro-14-studio.jpg",
     "variants": [
-      { "label": "Finish", "options": ["Space Slate", "Silver"] },
-      { "label": "Memory", "options": ["16GB / 512GB", "32GB / 1TB"] }
+      {
+        "label": "Finish",
+        "options": [
+          "Space Slate",
+          "Silver"
+        ]
+      },
+      {
+        "label": "Memory",
+        "options": [
+          "16GB / 512GB",
+          "32GB / 1TB"
+        ]
+      }
     ],
     "stock": 16,
     "featured": true,
@@ -85,10 +136,22 @@
     "category": "electronics",
     "subCategory": "laptops",
     "brand": "Velo",
-    "image": "/images/products/laptop.svg",
+    "image": "/images/products/aerolite-13-ultrabook.jpg",
     "variants": [
-      { "label": "Finish", "options": ["Starlight", "Ink"] },
-      { "label": "Memory", "options": ["16GB / 512GB", "24GB / 1TB"] }
+      {
+        "label": "Finish",
+        "options": [
+          "Starlight",
+          "Ink"
+        ]
+      },
+      {
+        "label": "Memory",
+        "options": [
+          "16GB / 512GB",
+          "24GB / 1TB"
+        ]
+      }
     ],
     "stock": 22,
     "featured": false,
@@ -104,9 +167,16 @@
     "category": "electronics",
     "subCategory": "audio",
     "brand": "SonicLab",
-    "image": "/images/products/audio.svg",
+    "image": "/images/products/studio-anc-wireless-headphones.jpg",
     "variants": [
-      { "label": "Color", "options": ["Charcoal", "Sandstone", "Emerald"] }
+      {
+        "label": "Color",
+        "options": [
+          "Charcoal",
+          "Sandstone",
+          "Emerald"
+        ]
+      }
     ],
     "stock": 44,
     "featured": true,
@@ -122,9 +192,15 @@
     "category": "electronics",
     "subCategory": "audio",
     "brand": "SonicLab",
-    "image": "/images/products/audio.svg",
+    "image": "/images/products/clarity-buds-pro.jpg",
     "variants": [
-      { "label": "Color", "options": ["Matte Black", "Frost White"] }
+      {
+        "label": "Color",
+        "options": [
+          "Matte Black",
+          "Frost White"
+        ]
+      }
     ],
     "stock": 52,
     "featured": false,
@@ -140,10 +216,25 @@
     "category": "apparel",
     "subCategory": "outerwear",
     "brand": "AeroWear",
-    "image": "/images/products/outerwear.svg",
+    "image": "/images/products/all-weather-tech-shell-jacket.jpg",
     "variants": [
-      { "label": "Color", "options": ["Pine Green", "Slate Black", "Stone"] },
-      { "label": "Size", "options": ["S", "M", "L", "XL"] }
+      {
+        "label": "Color",
+        "options": [
+          "Pine Green",
+          "Slate Black",
+          "Stone"
+        ]
+      },
+      {
+        "label": "Size",
+        "options": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
     ],
     "stock": 30,
     "featured": true,
@@ -159,10 +250,25 @@
     "category": "apparel",
     "subCategory": "outerwear",
     "brand": "AeroWear",
-    "image": "/images/products/outerwear.svg",
+    "image": "/images/products/merino-everyday-overshirt.jpg",
     "variants": [
-      { "label": "Color", "options": ["Charcoal", "Oatmeal", "Navy"] },
-      { "label": "Size", "options": ["S", "M", "L", "XL"] }
+      {
+        "label": "Color",
+        "options": [
+          "Charcoal",
+          "Oatmeal",
+          "Navy"
+        ]
+      },
+      {
+        "label": "Size",
+        "options": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
     ],
     "stock": 25,
     "featured": false,
@@ -178,10 +284,25 @@
     "category": "apparel",
     "subCategory": "footwear",
     "brand": "AeroWear",
-    "image": "/images/products/footwear.svg",
+    "image": "/images/products/stride-knit-runner.jpg",
     "variants": [
-      { "label": "Color", "options": ["Cloud White", "Obsidian", "Olive"] },
-      { "label": "Size", "options": ["US 8", "US 9", "US 10", "US 11"] }
+      {
+        "label": "Color",
+        "options": [
+          "Cloud White",
+          "Obsidian",
+          "Olive"
+        ]
+      },
+      {
+        "label": "Size",
+        "options": [
+          "US 8",
+          "US 9",
+          "US 10",
+          "US 11"
+        ]
+      }
     ],
     "stock": 40,
     "featured": false,
@@ -197,10 +318,24 @@
     "category": "apparel",
     "subCategory": "footwear",
     "brand": "PeakGear",
-    "image": "/images/products/footwear.svg",
+    "image": "/images/products/trailridge-weather-boot.jpg",
     "variants": [
-      { "label": "Color", "options": ["Espresso", "Black"] },
-      { "label": "Size", "options": ["US 8", "US 9", "US 10", "US 11"] }
+      {
+        "label": "Color",
+        "options": [
+          "Espresso",
+          "Black"
+        ]
+      },
+      {
+        "label": "Size",
+        "options": [
+          "US 8",
+          "US 9",
+          "US 10",
+          "US 11"
+        ]
+      }
     ],
     "stock": 3,
     "featured": false,
@@ -216,9 +351,16 @@
     "category": "home",
     "subCategory": "lighting",
     "brand": "Lumina",
-    "image": "/images/products/lighting.svg",
+    "image": "/images/products/halo-minimalist-desk-lamp.jpg",
     "variants": [
-      { "label": "Finish", "options": ["Matte Black", "Brushed Silver", "Champagne"] }
+      {
+        "label": "Finish",
+        "options": [
+          "Matte Black",
+          "Brushed Silver",
+          "Champagne"
+        ]
+      }
     ],
     "stock": 33,
     "featured": true,
@@ -234,10 +376,23 @@
     "category": "home",
     "subCategory": "workspace",
     "brand": "KeyCraft",
-    "image": "/images/products/workspace.svg",
+    "image": "/images/products/keycraft-low-profile-keyboard.jpg",
     "variants": [
-      { "label": "Switch", "options": ["Tactile Brown", "Linear Red", "Silent Banana"] },
-      { "label": "Frame", "options": ["Dark Gray", "Silver"] }
+      {
+        "label": "Switch",
+        "options": [
+          "Tactile Brown",
+          "Linear Red",
+          "Silent Banana"
+        ]
+      },
+      {
+        "label": "Frame",
+        "options": [
+          "Dark Gray",
+          "Silver"
+        ]
+      }
     ],
     "stock": 38,
     "featured": false,
@@ -253,10 +408,22 @@
     "category": "home",
     "subCategory": "workspace",
     "brand": "Lumina",
-    "image": "/images/products/workspace.svg",
+    "image": "/images/products/nordic-felt-desk-mat.jpg",
     "variants": [
-      { "label": "Color", "options": ["Heather Slate", "Warm Charcoal"] },
-      { "label": "Size", "options": ["Medium (70x30cm)", "Large (90x40cm)"] }
+      {
+        "label": "Color",
+        "options": [
+          "Heather Slate",
+          "Warm Charcoal"
+        ]
+      },
+      {
+        "label": "Size",
+        "options": [
+          "Medium (70x30cm)",
+          "Large (90x40cm)"
+        ]
+      }
     ],
     "stock": 60,
     "featured": false,
@@ -272,9 +439,16 @@
     "category": "accessories",
     "subCategory": "carry",
     "brand": "PeakGear",
-    "image": "/images/products/carry.svg",
+    "image": "/images/products/peakgear-transit-backpack-24l.jpg",
     "variants": [
-      { "label": "Color", "options": ["Jet Black", "Coyote Tan", "Deep Sage"] }
+      {
+        "label": "Color",
+        "options": [
+          "Jet Black",
+          "Coyote Tan",
+          "Deep Sage"
+        ]
+      }
     ],
     "stock": 27,
     "featured": false,
@@ -290,9 +464,15 @@
     "category": "accessories",
     "subCategory": "carry",
     "brand": "PeakGear",
-    "image": "/images/products/carry.svg",
+    "image": "/images/products/modular-tech-organizer-pouch.jpg",
     "variants": [
-      { "label": "Color", "options": ["Charcoal", "Midnight Blue"] }
+      {
+        "label": "Color",
+        "options": [
+          "Charcoal",
+          "Midnight Blue"
+        ]
+      }
     ],
     "stock": 65,
     "featured": false,

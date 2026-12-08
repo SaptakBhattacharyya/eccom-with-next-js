@@ -43,14 +43,14 @@ export function ProductImageGallery({ images, name }: ProductImageGalleryProps) 
           ))}
         </div>
       )}
-      <div className="flex flex-1 items-center justify-center rounded-2xl bg-[#EFEAE0]/80 p-8">
+      <div className="flex flex-1 items-center justify-center overflow-hidden rounded-2xl bg-[#EFEAE0]/80">
         <Image
           src={current}
           alt={name}
-          width={420}
-          height={320}
+          width={640}
+          height={520}
           priority
-          className="h-80 w-full object-contain"
+          className="h-88 w-full object-cover"
         />
       </div>
     </div>

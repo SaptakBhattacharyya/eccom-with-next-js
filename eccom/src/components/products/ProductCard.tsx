@@ -32,14 +32,14 @@ export function ProductCard({ product }: ProductCardProps) {
       <div>
         <Link
           href={`/products/${product.id}`}
-          className="block overflow-hidden bg-[#EFEAE0]/75 p-6"
+          className="block overflow-hidden bg-[#EFEAE0]/75"
         >
           <Image
             src={product.image}
             alt={product.name}
-            width={400}
-            height={300}
-            className="h-44 w-full object-contain transition-transform duration-300 group-hover:scale-105"
+            width={480}
+            height={360}
+            className="h-52 w-full object-cover transition-transform duration-300 group-hover:scale-105"
           />
         </Link>
         <div className="space-y-1.5 px-5 pt-4 pb-3">

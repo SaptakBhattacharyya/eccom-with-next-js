@@ -106,7 +106,7 @@ export default function CartPage() {
                     alt={item.name}
                     width={72}
                     height={72}
-                    className="h-18 w-18 rounded-xl bg-[#EFEAE0]/80 object-contain p-2"
+                    className="h-18 w-18 rounded-xl bg-[#EFEAE0]/80 object-cover"
                   />
                   <div>
                     <Link
