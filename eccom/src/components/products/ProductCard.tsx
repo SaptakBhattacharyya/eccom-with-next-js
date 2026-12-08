@@ -10,7 +10,7 @@ interface ProductCardProps {
 
 export function ProductCard({ product }: ProductCardProps) {
   return (
-    <article className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-200 bg-white transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/60">
+    <article className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-[#E6DFD3] bg-white transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/60">
       <div className="absolute top-3 right-3 z-10">
         <WishlistToggleButton productId={product.id} compact />
       </div>
@@ -18,7 +18,7 @@ export function ProductCard({ product }: ProductCardProps) {
       <div>
         <Link
           href={`/products/${product.id}`}
-          className="block overflow-hidden bg-slate-100 p-4 dark:bg-slate-900"
+          className="block overflow-hidden bg-[#F2ECE1]/70 p-5 dark:bg-slate-900"
         >
           <Image
             src={product.image}
@@ -51,13 +51,13 @@ export function ProductCard({ product }: ProductCardProps) {
         </div>
       </div>
 
-      <div className="flex items-center justify-between border-t border-slate-100 px-5 py-3.5 dark:border-slate-800">
-        <span className="text-base font-bold text-slate-900 dark:text-white">
+      <div className="flex items-center justify-between border-t border-[#E6DFD3] px-5 py-3.5 dark:border-slate-800">
+        <span className="text-base font-bold text-[#1A1D1B] dark:text-white">
           {formatPrice(product.price, product.currency)}
         </span>
         <Link
           href={`/products/${product.id}`}
-          className="rounded-full bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-emerald-600 dark:bg-emerald-500 dark:text-slate-950 dark:hover:bg-emerald-400"
+          className="rounded-full bg-[#1A1D1B] px-4 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-[#143A2A] dark:bg-emerald-500 dark:text-slate-950 dark:hover:bg-emerald-400"
         >
           View Details
         </Link>

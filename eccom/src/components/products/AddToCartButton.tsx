@@ -48,7 +48,7 @@ export function AddToCartButton({
       type="button"
       disabled={stock <= 0}
       onClick={handleAdd}
-      className="inline-flex flex-1 items-center justify-center rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-emerald-600 disabled:cursor-not-allowed disabled:opacity-50 dark:bg-emerald-500 dark:text-slate-950 dark:hover:bg-emerald-400"
+      className="inline-flex flex-1 items-center justify-center rounded-full bg-[#143A2A] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1B4D38] disabled:cursor-not-allowed disabled:opacity-50 dark:bg-emerald-500 dark:text-slate-950 dark:hover:bg-emerald-400"
     >
       {stock <= 0 ? "Out of stock" : added ? "Added to cart!" : "Add to Cart"}
     </button>

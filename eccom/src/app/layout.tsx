@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full scroll-smooth antialiased">
-      <body className="flex min-h-full flex-col bg-white font-sans text-slate-900 dark:bg-slate-950 dark:text-slate-50">
+      <body className="flex min-h-full flex-col bg-[#FAF7F2] font-sans text-[#1A1D1B] dark:bg-slate-950 dark:text-slate-50">
         <AuthSessionProvider>
           <StoreSyncController />
           <Suspense

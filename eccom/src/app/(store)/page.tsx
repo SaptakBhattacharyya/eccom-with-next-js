@@ -17,36 +17,37 @@ async function HomeContent() {
 
   return (
     <div className="mx-auto max-w-7xl space-y-16 px-4 py-12 sm:px-6 lg:px-8">
-      <section className="relative overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-slate-50 via-white to-emerald-50/70 p-8 sm:p-12 dark:border-slate-800 dark:from-slate-900 dark:via-slate-950 dark:to-emerald-950/30">
+      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0E1F18] via-[#132C21] to-[#1A3D2E] p-8 text-white shadow-xl sm:p-12">
         <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
           <div className="max-w-2xl space-y-5">
-            <span className="inline-flex items-center rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-emerald-700 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
+            <span className="inline-flex items-center rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-emerald-300">
               2026 Collection
             </span>
-            <h1 className="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl dark:text-white">
-              Curated tech, apparel, and studio essentials.
+            <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
+              Curated tech, apparel, and{" "}
+              <span className="text-emerald-400">studio essentials.</span>
             </h1>
-            <p className="text-base leading-relaxed text-slate-600 sm:text-lg dark:text-slate-300">
+            <p className="text-base leading-relaxed text-slate-300 sm:text-lg">
               Explore thoughtfully engineered gear backed by real-time inventory,
               verified customer reviews, and Cash on Delivery checkout.
             </p>
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <Link
                 href="/products"
-                className="rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-emerald-600 dark:bg-emerald-500 dark:text-slate-950 dark:hover:bg-emerald-400"
+                className="rounded-full bg-emerald-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-emerald-500"
               >
-                Shop All Products
+                Shop All Products &rarr;
               </Link>
               <Link
                 href="/categories"
-                className="rounded-full border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+                className="rounded-full border border-white/25 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
               >
                 Browse Categories
               </Link>
             </div>
           </div>
 
-          <div className="flex items-center justify-center rounded-2xl border border-slate-200/80 bg-white p-8 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <div className="flex items-center justify-center rounded-2xl border border-white/15 bg-white/5 p-8 backdrop-blur-sm">
             <Image
               src="/images/logo.svg"
               alt="Eccom brand emblem"
@@ -55,6 +56,36 @@ async function HomeContent() {
               priority
               className="h-28 w-28 rounded-2xl"
             />
+          </div>
+        </div>
+
+        <div className="mt-10 grid grid-cols-1 gap-4 border-t border-white/10 pt-6 text-xs text-slate-300 sm:grid-cols-3">
+          <div className="flex items-center gap-2.5">
+            <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-emerald-500/20 text-emerald-300">
+              &#10003;
+            </span>
+            <div>
+              <p className="font-semibold text-white">Fast Delivery</p>
+              <p className="text-slate-400">Tracked dispatch nationwide</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-2.5">
+            <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-emerald-500/20 text-emerald-300">
+              &#10003;
+            </span>
+            <div>
+              <p className="font-semibold text-white">Cash on Delivery</p>
+              <p className="text-slate-400">Pay safely at your doorstep</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-2.5">
+            <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-emerald-500/20 text-emerald-300">
+              &#10003;
+            </span>
+            <div>
+              <p className="font-semibold text-white">7-Day Returns</p>
+              <p className="text-slate-400">Hassle-free return window</p>
+            </div>
           </div>
         </div>
       </section>
