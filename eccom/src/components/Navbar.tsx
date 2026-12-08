@@ -5,6 +5,7 @@ import { publicEnv } from "@/lib/env";
 import { CartBadge } from "./layout/CartBadge";
 import { NavbarAuthSlot } from "./layout/NavbarAuthSlot";
 import { NavbarNavClient } from "./layout/NavbarNavClient";
+import { NavbarShell } from "./layout/NavbarShell";
 
 /**
  * Server Component storefront navigation bar.
@@ -12,7 +13,7 @@ import { NavbarNavClient } from "./layout/NavbarNavClient";
  */
 export function Navbar() {
   return (
-    <header className="sticky top-0 z-50 border-b border-[#E6DFD3] bg-[#FAF7F2]/95 backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-950/90">
+    <NavbarShell>
       <div className="relative mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
@@ -27,10 +28,10 @@ export function Navbar() {
             className="h-9 w-9 shrink-0 rounded-lg shadow-sm"
           />
           <div className="flex flex-col">
-            <span className="text-lg font-bold tracking-tight text-slate-900 dark:text-slate-50">
+            <span className="text-lg font-bold tracking-tight text-[#1A1D1B] group-data-[home=true]/nav:text-white">
               {publicEnv.storeName}
             </span>
-            <span className="text-[11px] font-medium uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
+            <span className="text-[11px] font-medium uppercase tracking-wider text-emerald-700 group-data-[home=true]/nav:text-emerald-400">
               Modern Commerce
             </span>
           </div>
@@ -44,7 +45,7 @@ export function Navbar() {
           <Link
             href="/products"
             aria-label="Search catalog"
-            className="hidden h-9 w-9 items-center justify-center rounded-full border border-[#E6DFD3] bg-white text-[#1A1D1B] transition-colors hover:border-[#143A2A] hover:text-[#143A2A] sm:inline-flex"
+            className="hidden h-9 w-9 items-center justify-center rounded-full border border-[#E6DFD3] bg-white text-[#1A1D1B] transition-colors hover:border-[#143A2A] hover:text-[#143A2A] group-data-[home=true]/nav:border-white/15 group-data-[home=true]/nav:bg-white/5 group-data-[home=true]/nav:text-white group-data-[home=true]/nav:hover:bg-white/15 sm:inline-flex"
           >
             <svg
               aria-hidden="true"
@@ -64,13 +65,13 @@ export function Navbar() {
           <CartBadge />
           <Suspense
             fallback={
-              <div className="h-9 w-20 animate-pulse rounded-full bg-slate-200 dark:bg-slate-800" />
+              <div className="h-9 w-20 animate-pulse rounded-full bg-slate-200/60" />
             }
           >
             <NavbarAuthSlot />
           </Suspense>
         </div>
       </div>
-    </header>
+    </NavbarShell>
   );
 }

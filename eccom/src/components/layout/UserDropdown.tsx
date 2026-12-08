@@ -39,13 +39,13 @@ export function UserDropdown({ user }: UserDropdownProps) {
       <div className="flex items-center gap-2">
         <Link
           href="/login"
-          className="rounded-full bg-[#141917] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#143A2A]"
+          className="rounded-full bg-[#141917] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#143A2A] group-data-[home=true]/nav:bg-white/10 group-data-[home=true]/nav:hover:bg-emerald-600"
         >
           Login
         </Link>
         <Link
           href="/register"
-          className="hidden rounded-full border border-[#E6DFD3] bg-white px-4 py-2 text-sm font-medium text-[#1A1D1B] transition-colors hover:border-[#143A2A] sm:inline-flex"
+          className="hidden rounded-full border border-[#E6DFD3] bg-white px-4 py-2 text-sm font-medium text-[#1A1D1B] transition-colors hover:border-[#143A2A] group-data-[home=true]/nav:border-white/20 group-data-[home=true]/nav:bg-transparent group-data-[home=true]/nav:text-white sm:inline-flex"
         >
           Register
         </Link>
@@ -59,7 +59,7 @@ export function UserDropdown({ user }: UserDropdownProps) {
         type="button"
         onClick={() => setOpen((prev) => !prev)}
         aria-expanded={open}
-        className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-sm font-medium text-slate-800 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800"
+        className="inline-flex items-center gap-2 rounded-full border border-[#E6DFD3] bg-white px-3 py-1.5 text-sm font-medium text-[#1A1D1B] transition-colors hover:bg-[#EFEAE0] group-data-[home=true]/nav:border-white/20 group-data-[home=true]/nav:bg-white/10 group-data-[home=true]/nav:text-white"
       >
         <span className="flex h-6 w-6 items-center justify-center rounded-full bg-emerald-600 text-xs font-bold text-white uppercase">
           {user.name.slice(0, 1)}

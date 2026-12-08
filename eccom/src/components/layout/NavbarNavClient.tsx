@@ -40,8 +40,8 @@ export function NavbarNavClient() {
               className={cn(
                 "rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors",
                 active
-                  ? "bg-[#E3EFE7] font-semibold text-[#143A2A]"
-                  : "text-[#575A55] hover:bg-[#EFEAE0] hover:text-[#1A1D1B]",
+                  ? "bg-[#E3EFE7] font-semibold text-[#143A2A] group-data-[home=true]/nav:bg-white/15 group-data-[home=true]/nav:text-white"
+                  : "text-[#575A55] hover:bg-[#EFEAE0] hover:text-[#1A1D1B] group-data-[home=true]/nav:text-slate-300 group-data-[home=true]/nav:hover:bg-white/10 group-data-[home=true]/nav:hover:text-white",
               )}
             >
               {link.label}
@@ -55,7 +55,7 @@ export function NavbarNavClient() {
         onClick={() => setMobileOpen((prev) => !prev)}
         aria-expanded={mobileOpen}
         aria-label="Toggle navigation menu"
-        className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-100 md:hidden dark:border-slate-800 dark:text-slate-200 dark:hover:bg-slate-800"
+        className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#E6DFD3] text-[#1A1D1B] hover:bg-[#EFEAE0] group-data-[home=true]/nav:border-white/15 group-data-[home=true]/nav:text-white group-data-[home=true]/nav:hover:bg-white/10 md:hidden"
       >
         <svg
           aria-hidden="true"
