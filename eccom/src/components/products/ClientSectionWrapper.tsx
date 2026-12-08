@@ -35,9 +35,9 @@ export function ClientSectionWrapper({
           type="button"
           onClick={() => setExpanded((prev) => !prev)}
           aria-expanded={expanded}
-          className="rounded-full border border-[#E6DFD3] bg-white px-3.5 py-1.5 text-xs font-medium text-[#575A55] transition-colors hover:border-[#143A2A] hover:text-[#143A2A]"
+          className="text-xs font-medium text-[#767A73] hover:text-[#143A2A] hover:underline"
         >
-          {expanded ? "Collapse" : "Expand"}
+          {expanded ? "Hide catalog" : "Show catalog"}
         </button>
       </div>
       {expanded && <div>{children}</div>}

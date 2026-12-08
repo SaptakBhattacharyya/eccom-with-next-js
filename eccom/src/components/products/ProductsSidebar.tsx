@@ -139,7 +139,7 @@ export function ProductsSidebar({ meta }: ProductsSidebarProps) {
         </ul>
       </div>
 
-      <div>
+      <div className="border-t border-[#E6DFD3] pt-5">
         <h3 className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-[#767A73]">
           Brand
         </h3>
@@ -167,7 +167,7 @@ export function ProductsSidebar({ meta }: ProductsSidebarProps) {
         </div>
       </div>
 
-      <div>
+      <div className="border-t border-[#E6DFD3] pt-5">
         <h3 className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-[#767A73]">
           Price Range ({formatPrice(meta.minPrice)} &ndash;{" "}
           {formatPrice(meta.maxPrice)})
@@ -212,7 +212,7 @@ export function ProductsSidebar({ meta }: ProductsSidebarProps) {
   );
 
   return (
-    <aside className="w-full shrink-0 lg:w-64">
+    <aside className="w-full shrink-0 lg:w-56">
       <button
         type="button"
         onClick={() => setMobileOpen((prev) => !prev)}

@@ -50,13 +50,31 @@ export default function CartPage() {
   return (
     <div className="mx-auto max-w-5xl space-y-8 px-4 py-12 sm:px-6 lg:px-8">
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <h1 className="text-3xl font-bold tracking-tight text-[#1A1D1B]">
-            Your Shopping Cart
-          </h1>
-          <p className="mt-1 text-sm text-[#646862]">
-            Free shipping on orders over $200 &bull; Cash on Delivery checkout.
-          </p>
+        <div className="flex items-start gap-3">
+          <div className="mt-1 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#E3EFE7] text-[#143A2A]">
+            <svg
+              aria-hidden="true"
+              className="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              strokeWidth={2}
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"
+              />
+            </svg>
+          </div>
+          <div>
+            <h1 className="text-3xl font-bold tracking-tight text-[#1A1D1B]">
+              Your Shopping Cart
+            </h1>
+            <p className="mt-1 text-sm text-[#646862]">
+              Free shipping on orders over $200 &bull; Cash on Delivery checkout.
+            </p>
+          </div>
         </div>
         <div className="flex items-center gap-4">
           {items.length > 0 && (

@@ -47,15 +47,23 @@ async function HomeContent() {
             </div>
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl border border-white/15 bg-[#0E1F18] shadow-2xl">
-            <Image
-              src="/images/products/hero-headphones.jpg"
-              alt="Studio ANC Wireless Headphones featured hardware"
-              width={360}
-              height={280}
-              priority
-              className="h-60 w-80 object-cover"
-            />
+          <div className="relative shrink-0">
+            <div className="overflow-hidden rounded-2xl border border-white/15 bg-[#0E1F18] shadow-2xl">
+              <Image
+                src="/images/products/hero-headphones.jpg"
+                alt="Studio ANC Wireless Headphones featured hardware"
+                width={420}
+                height={320}
+                priority
+                className="h-64 w-84 object-cover sm:h-72 sm:w-96"
+              />
+            </div>
+            <div className="absolute top-3 right-3 rounded-xl border border-white/15 bg-[#0E1F18]/85 px-3 py-1.5 text-right backdrop-blur-md">
+              <p className="text-[11px] font-semibold text-emerald-300">
+                Premium Quality
+              </p>
+              <p className="text-[10px] text-slate-300">Verified Stock</p>
+            </div>
           </div>
         </div>
 
@@ -117,14 +125,21 @@ async function HomeContent() {
               electronics: "/images/products/studio-anc-wireless-headphones.jpg",
               home: "/images/products/halo-minimalist-desk-lamp.jpg",
             };
+            const catTaglines: Record<string, string> = {
+              accessories: "Carry more",
+              apparel: "Dress better",
+              electronics: "Explore gear",
+              home: "Upgrade home",
+            };
             const catImg = catImgMap[cat.slug] ?? "/images/products/keycraft-low-profile-keyboard.jpg";
+            const catTag = catTaglines[cat.slug] ?? "Browse all";
             return (
               <div
                 key={cat.slug}
                 className="group flex flex-col justify-between rounded-2xl border border-[#E6DFD3] bg-[#EFEAE0]/70 p-4 transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-md"
               >
                 <div>
-                  <div className="mb-3.5 overflow-hidden rounded-xl bg-white">
+                  <Link href={`/categories/${cat.slug}`} className="mb-3.5 block overflow-hidden rounded-xl bg-white">
                     <Image
                       src={catImg}
                       alt={cat.slug}
@@ -132,7 +147,7 @@ async function HomeContent() {
                       height={200}
                       className="h-32 w-full object-cover transition-transform duration-300 group-hover:scale-105"
                     />
-                  </div>
+                  </Link>
                   <div className="flex items-center justify-between">
                     <Link
                       href={`/categories/${cat.slug}`}
@@ -144,7 +159,7 @@ async function HomeContent() {
                       {cat.count}
                     </span>
                   </div>
-                  <div className="mt-2.5 flex flex-wrap gap-1.5">
+                  <div className="mt-2 flex flex-wrap gap-1.5">
                     {cat.subCategories.map((sub) => (
                       <Link
                         key={sub.slug}
@@ -158,9 +173,9 @@ async function HomeContent() {
                 </div>
                 <Link
                   href={`/categories/${cat.slug}`}
-                  className="mt-4 inline-flex items-center text-xs font-semibold text-[#143A2A] hover:underline"
+                  className="mt-3.5 inline-flex items-center text-xs font-semibold text-[#143A2A] hover:underline"
                 >
-                  Explore &rarr;
+                  {catTag} &rarr;
                 </Link>
               </div>
             );

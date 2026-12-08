@@ -14,7 +14,7 @@ export default async function ProductsLayout({
       <div className="flex flex-col gap-8 lg:flex-row">
         <Suspense
           fallback={
-            <aside className="hidden h-96 w-64 shrink-0 animate-pulse rounded-2xl bg-slate-100 lg:block dark:bg-slate-900" />
+            <aside className="hidden h-96 w-56 shrink-0 animate-pulse rounded-2xl bg-[#EFEAE0] lg:block" />
           }
         >
           <ProductsSidebar meta={meta} />
