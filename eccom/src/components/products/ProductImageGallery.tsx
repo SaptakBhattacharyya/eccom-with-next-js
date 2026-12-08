@@ -16,19 +16,9 @@ export function ProductImageGallery({ images, name }: ProductImageGalleryProps) 
   const current = safeImages[selectedIndex] ?? safeImages[0];
 
   return (
-    <div className="space-y-3">
-      <div className="flex items-center justify-center rounded-2xl bg-slate-100 p-8 dark:bg-slate-900">
-        <Image
-          src={current}
-          alt={name}
-          width={420}
-          height={320}
-          priority
-          className="h-72 w-full object-contain"
-        />
-      </div>
+    <div className="flex flex-col-reverse gap-3 sm:flex-row">
       {safeImages.length > 1 && (
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-row gap-2 sm:flex-col">
           {safeImages.map((img, idx) => (
             <button
               key={`${img}-${idx}`}
@@ -38,8 +28,8 @@ export function ProductImageGallery({ images, name }: ProductImageGalleryProps) 
               className={cn(
                 "overflow-hidden rounded-xl border p-1.5 transition-colors",
                 idx === selectedIndex
-                  ? "border-emerald-600 bg-emerald-50 dark:bg-emerald-950/40"
-                  : "border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900",
+                  ? "border-[#143A2A] bg-[#E3EFE7]"
+                  : "border-[#E6DFD3] bg-white hover:border-[#143A2A]/50",
               )}
             >
               <Image
@@ -47,12 +37,22 @@ export function ProductImageGallery({ images, name }: ProductImageGalleryProps) 
                 alt={`${name} thumbnail ${idx + 1}`}
                 width={56}
                 height={56}
-                className="h-12 w-12 object-contain"
+                className="h-14 w-14 object-contain"
               />
             </button>
           ))}
         </div>
       )}
+      <div className="flex flex-1 items-center justify-center rounded-2xl bg-[#EFEAE0]/80 p-8">
+        <Image
+          src={current}
+          alt={name}
+          width={420}
+          height={320}
+          priority
+          className="h-80 w-full object-contain"
+        />
+      </div>
     </div>
   );
 }

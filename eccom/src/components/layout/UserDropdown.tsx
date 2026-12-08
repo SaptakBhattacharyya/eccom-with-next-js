@@ -39,13 +39,13 @@ export function UserDropdown({ user }: UserDropdownProps) {
       <div className="flex items-center gap-2">
         <Link
           href="/login"
-          className="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800"
+          className="rounded-full bg-[#141917] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#143A2A]"
         >
           Login
         </Link>
         <Link
           href="/register"
-          className="hidden rounded-full bg-slate-900 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-slate-800 sm:inline-flex dark:bg-emerald-500 dark:text-slate-950 dark:hover:bg-emerald-400"
+          className="hidden rounded-full border border-[#E6DFD3] bg-white px-4 py-2 text-sm font-medium text-[#1A1D1B] transition-colors hover:border-[#143A2A] sm:inline-flex"
         >
           Register
         </Link>

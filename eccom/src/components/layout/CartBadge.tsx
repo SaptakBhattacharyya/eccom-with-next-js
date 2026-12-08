@@ -17,7 +17,7 @@ export function CartBadge() {
     <Link
       href="/cart"
       aria-label={`Shopping cart with ${count} items`}
-      className="relative inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-2 text-sm font-medium text-slate-700 transition-colors hover:border-emerald-500 hover:text-emerald-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-emerald-500 dark:hover:text-emerald-400"
+      className="relative inline-flex items-center gap-2 rounded-full border border-[#E6DFD3] bg-white px-3.5 py-2 text-sm font-medium text-[#1A1D1B] transition-colors hover:border-[#143A2A] hover:text-[#143A2A]"
     >
       <svg
         aria-hidden="true"
@@ -34,7 +34,7 @@ export function CartBadge() {
         />
       </svg>
       <span className="hidden sm:inline">Cart</span>
-      <span className="inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-emerald-600 px-1.5 text-xs font-bold text-white">
+      <span className="inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-[#143A2A] px-1.5 text-xs font-bold text-white">
         {count}
       </span>
     </Link>

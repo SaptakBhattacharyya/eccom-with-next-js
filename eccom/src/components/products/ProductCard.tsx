@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { formatPrice } from "@/lib/utils";
 import type { Product } from "@/types";
+import { AddToCartButton } from "./AddToCartButton";
 import { WishlistToggleButton } from "./WishlistToggleButton";
 
 interface ProductCardProps {
@@ -9,8 +10,21 @@ interface ProductCardProps {
 }
 
 export function ProductCard({ product }: ProductCardProps) {
+  const defaultVariant =
+    product.variants.length > 0
+      ? product.variants
+          .map((g) => g.options[0])
+          .filter(Boolean)
+          .join(" / ") || undefined
+      : undefined;
+
   return (
-    <article className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-[#E6DFD3] bg-white transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/60">
+    <article className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-[#E6DFD3] bg-white transition-all hover:-translate-y-0.5 hover:shadow-md">
+      {product.featured && (
+        <span className="absolute top-3 left-3 z-10 rounded-full bg-[#143A2A] px-2.5 py-1 text-[10px] font-semibold tracking-wide text-white">
+          Best Seller
+        </span>
+      )}
       <div className="absolute top-3 right-3 z-10">
         <WishlistToggleButton productId={product.id} compact />
       </div>
@@ -18,7 +32,7 @@ export function ProductCard({ product }: ProductCardProps) {
       <div>
         <Link
           href={`/products/${product.id}`}
-          className="block overflow-hidden bg-[#F2ECE1]/70 p-5 dark:bg-slate-900"
+          className="block overflow-hidden bg-[#EFEAE0]/75 p-6"
         >
           <Image
             src={product.image}
@@ -28,39 +42,40 @@ export function ProductCard({ product }: ProductCardProps) {
             className="h-44 w-full object-contain transition-transform duration-300 group-hover:scale-105"
           />
         </Link>
-        <div className="p-5">
-          <div className="flex items-center justify-between gap-2 text-xs">
-            <span className="rounded-full bg-slate-100 px-2.5 py-0.5 font-medium capitalize text-slate-700 dark:bg-slate-800 dark:text-slate-300">
-              {product.category} / {product.subCategory}
-            </span>
-            <span className="font-medium text-amber-600 dark:text-amber-400">
-              &#9733; {product.rating.toFixed(1)}
-            </span>
-          </div>
-          <Link href={`/products/${product.id}`} className="mt-3 block">
-            <h3 className="text-base font-semibold text-slate-900 transition-colors group-hover:text-emerald-600 dark:text-white dark:group-hover:text-emerald-400">
+        <div className="space-y-1.5 px-5 pt-4 pb-3">
+          <Link href={`/products/${product.id}`} className="block">
+            <h3 className="truncate text-base font-semibold text-[#1A1D1B] transition-colors group-hover:text-[#143A2A]">
               {product.name}
             </h3>
           </Link>
-          <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">
-            {product.brand}
-          </p>
-          <p className="mt-2 line-clamp-2 text-sm text-slate-600 dark:text-slate-300">
-            {product.description}
+          <div className="flex items-center justify-between gap-2">
+            <span className="text-base font-bold text-[#1A1D1B]">
+              {formatPrice(product.price, product.currency)}
+            </span>
+            <span className="text-xs font-medium text-[#575A55]">
+              <span className="text-amber-500">&#9733;</span>{" "}
+              {product.rating.toFixed(1)}
+              {product.numReviews > 0 ? ` (${product.numReviews})` : ""}
+            </span>
+          </div>
+          <p className="text-xs font-medium capitalize text-[#767A73]">
+            {product.brand} &bull; {product.category}
           </p>
         </div>
       </div>
 
-      <div className="flex items-center justify-between border-t border-[#E6DFD3] px-5 py-3.5 dark:border-slate-800">
-        <span className="text-base font-bold text-[#1A1D1B] dark:text-white">
-          {formatPrice(product.price, product.currency)}
-        </span>
-        <Link
-          href={`/products/${product.id}`}
-          className="rounded-full bg-[#1A1D1B] px-4 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-[#143A2A] dark:bg-emerald-500 dark:text-slate-950 dark:hover:bg-emerald-400"
-        >
-          View Details
-        </Link>
+      <div className="px-5 pt-1 pb-4">
+        <AddToCartButton
+          productId={product.id}
+          name={product.name}
+          slug={product.slug}
+          price={product.price}
+          image={product.image}
+          stock={product.stock}
+          quantity={1}
+          variant={defaultVariant}
+          compact
+        />
       </div>
     </article>
   );

@@ -93,68 +93,94 @@ async function HomeContent() {
       <section>
         <div className="mb-6 flex items-end justify-between">
           <div>
-            <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
+            <h2 className="text-2xl font-bold tracking-tight text-[#1A1D1B]">
               Shop by Category
             </h2>
-            <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
+            <p className="mt-1 text-sm text-[#646862]">
               Explore nested collections across electronics, apparel, home, and
               accessories.
             </p>
           </div>
           <Link
             href="/categories"
-            className="text-sm font-semibold text-emerald-600 hover:underline dark:text-emerald-400"
+            className="text-sm font-semibold text-[#143A2A] hover:underline"
           >
-            All categories &rarr;
+            View all categories &rarr;
           </Link>
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {meta.categories.map((cat) => (
-            <div
-              key={cat.slug}
-              className="rounded-2xl border border-slate-200 bg-white p-5 transition-shadow hover:shadow-md dark:border-slate-800 dark:bg-slate-900/60"
-            >
-              <div className="flex items-center justify-between">
+          {meta.categories.map((cat) => {
+            const catImgMap: Record<string, string> = {
+              accessories: "/images/products/carry.svg",
+              apparel: "/images/products/outerwear.svg",
+              electronics: "/images/products/audio.svg",
+              home: "/images/products/lighting.svg",
+            };
+            const catImg = catImgMap[cat.slug] ?? "/images/products/workspace.svg";
+            return (
+              <div
+                key={cat.slug}
+                className="group flex flex-col justify-between rounded-2xl border border-[#E6DFD3] bg-[#EFEAE0]/70 p-5 transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-md"
+              >
+                <div>
+                  <div className="mb-4 flex h-28 items-center justify-center rounded-xl bg-white/80 p-3">
+                    <Image
+                      src={catImg}
+                      alt={cat.slug}
+                      width={96}
+                      height={96}
+                      className="h-20 w-20 object-contain transition-transform duration-300 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="flex items-center justify-between">
+                    <Link
+                      href={`/categories/${cat.slug}`}
+                      className="text-base font-bold capitalize text-[#1A1D1B] hover:text-[#143A2A]"
+                    >
+                      {cat.slug}
+                    </Link>
+                    <span className="rounded-full bg-white px-2.5 py-0.5 text-xs font-medium text-[#575A55]">
+                      {cat.count}
+                    </span>
+                  </div>
+                  <div className="mt-2.5 flex flex-wrap gap-1.5">
+                    {cat.subCategories.map((sub) => (
+                      <Link
+                        key={sub.slug}
+                        href={`/categories/${cat.slug}/${sub.slug}`}
+                        className="rounded-md bg-white/90 px-2 py-0.5 text-xs font-medium capitalize text-[#575A55] hover:bg-[#E3EFE7] hover:text-[#143A2A]"
+                      >
+                        {sub.slug}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
                 <Link
                   href={`/categories/${cat.slug}`}
-                  className="text-base font-bold capitalize text-slate-900 hover:text-emerald-600 dark:text-white dark:hover:text-emerald-400"
+                  className="mt-4 inline-flex items-center text-xs font-semibold text-[#143A2A] hover:underline"
                 >
-                  {cat.slug}
+                  Explore &rarr;
                 </Link>
-                <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-                  {cat.count}
-                </span>
               </div>
-              <div className="mt-3 flex flex-wrap gap-1.5">
-                {cat.subCategories.map((sub) => (
-                  <Link
-                    key={sub.slug}
-                    href={`/categories/${cat.slug}/${sub.slug}`}
-                    className="rounded-md bg-slate-50 px-2.5 py-1 text-xs font-medium capitalize text-slate-600 hover:bg-emerald-50 hover:text-emerald-700 dark:bg-slate-800/70 dark:text-slate-300"
-                  >
-                    {sub.slug}
-                  </Link>
-                ))}
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </section>
 
       <section>
         <div className="mb-6 flex items-end justify-between">
           <div>
-            <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
+            <h2 className="text-2xl font-bold tracking-tight text-[#1A1D1B]">
               Featured Products
             </h2>
-            <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
+            <p className="mt-1 text-sm text-[#646862]">
               Top-rated gear curated from our catalog.
             </p>
           </div>
           <Link
             href="/products"
-            className="text-sm font-semibold text-emerald-600 hover:underline dark:text-emerald-400"
+            className="text-sm font-semibold text-[#143A2A] hover:underline"
           >
             View all products &rarr;
           </Link>
@@ -169,16 +195,16 @@ async function HomeContent() {
       <section>
         <div className="mb-6 flex items-end justify-between">
           <div>
-            <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
+            <h2 className="text-2xl font-bold tracking-tight text-[#1A1D1B]">
               New Arrivals
             </h2>
-            <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
+            <p className="mt-1 text-sm text-[#646862]">
               Fresh additions recently added to the Eccom store.
             </p>
           </div>
           <Link
             href="/products?sort=newest"
-            className="text-sm font-semibold text-emerald-600 hover:underline dark:text-emerald-400"
+            className="text-sm font-semibold text-[#143A2A] hover:underline"
           >
             Browse newest &rarr;
           </Link>

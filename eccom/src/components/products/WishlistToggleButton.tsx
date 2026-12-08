@@ -65,10 +65,10 @@ export function WishlistToggleButton({
       aria-label={wishlisted ? "Remove from wishlist" : "Add to wishlist"}
       className={cn(
         "inline-flex items-center justify-center gap-1.5 rounded-full border font-semibold transition-colors disabled:opacity-50",
-        compact ? "h-8 w-8 text-sm" : "px-4 py-3 text-sm",
+        compact ? "h-8 w-8 text-sm shadow-sm" : "px-4 py-3 text-sm",
         wishlisted
-          ? "border-rose-300 bg-rose-50 text-rose-600 dark:border-rose-800 dark:bg-rose-950/60 dark:text-rose-300"
-          : "border-slate-200 bg-white text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800",
+          ? "border-rose-300 bg-rose-50 text-rose-600"
+          : "border-[#E6DFD3] bg-white text-[#575A55] hover:border-[#143A2A] hover:text-[#143A2A]",
       )}
     >
       <span aria-hidden="true">{wishlisted ? "\u2665" : "\u2661"}</span>

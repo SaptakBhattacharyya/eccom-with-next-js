@@ -21,28 +21,26 @@ export function ClientSectionWrapper({
   const [expanded, setExpanded] = useState(defaultOpen);
 
   return (
-    <section className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900/50">
-      <div className="flex items-center justify-between gap-4">
+    <section className="space-y-5">
+      <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h2 className="text-lg font-bold text-slate-900 dark:text-white">
+          <h1 className="text-3xl font-bold tracking-tight text-[#1A1D1B]">
             {title}
-          </h2>
+          </h1>
           {subtitle && (
-            <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
-              {subtitle}
-            </p>
+            <p className="mt-1 text-sm text-[#646862]">{subtitle}</p>
           )}
         </div>
         <button
           type="button"
           onClick={() => setExpanded((prev) => !prev)}
           aria-expanded={expanded}
-          className="rounded-full border border-slate-200 px-3 py-1 text-xs font-medium text-slate-600 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+          className="rounded-full border border-[#E6DFD3] bg-white px-3.5 py-1.5 text-xs font-medium text-[#575A55] transition-colors hover:border-[#143A2A] hover:text-[#143A2A]"
         >
           {expanded ? "Collapse" : "Expand"}
         </button>
       </div>
-      {expanded && <div className="mt-5">{children}</div>}
+      {expanded && <div>{children}</div>}
     </section>
   );
 }

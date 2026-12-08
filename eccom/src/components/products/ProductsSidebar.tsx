@@ -50,9 +50,7 @@ export function ProductsSidebar({ meta }: ProductsSidebarProps) {
   const sidebarBody = (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
-        <h2 className="text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white">
-          Catalog Filters
-        </h2>
+        <h2 className="text-base font-bold text-[#1A1D1B]">Filters</h2>
         {(activeCategory ||
           activeSubCategory ||
           activeBrand ||
@@ -61,26 +59,26 @@ export function ProductsSidebar({ meta }: ProductsSidebarProps) {
           pathname !== "/products") && (
           <Link
             href="/products"
-            className="text-xs font-medium text-emerald-600 hover:underline dark:text-emerald-400"
+            className="text-xs font-medium text-[#143A2A] hover:underline"
           >
-            Reset all
+            Clear all
           </Link>
         )}
       </div>
 
       <div>
-        <h3 className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-          Categories &amp; Subcategories
+        <h3 className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-[#767A73]">
+          Categories
         </h3>
-        <ul className="space-y-2">
+        <ul className="space-y-1.5">
           <li>
             <Link
               href="/products"
               className={cn(
                 "flex items-center justify-between rounded-lg px-2.5 py-1.5 text-sm transition-colors",
                 pathname === "/products" && !activeCategory
-                  ? "bg-emerald-50 font-semibold text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300"
-                  : "text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800",
+                  ? "bg-[#E3EFE7] font-semibold text-[#143A2A]"
+                  : "text-[#575A55] hover:bg-[#EFEAE0]",
               )}
             >
               <span>All Products</span>
@@ -98,15 +96,15 @@ export function ProductsSidebar({ meta }: ProductsSidebarProps) {
                   className={cn(
                     "flex items-center justify-between rounded-lg px-2.5 py-1.5 text-sm capitalize transition-colors",
                     catSelected
-                      ? "bg-emerald-50 font-semibold text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300"
-                      : "text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800",
+                      ? "bg-[#E3EFE7] font-semibold text-[#143A2A]"
+                      : "text-[#575A55] hover:bg-[#EFEAE0]",
                   )}
                 >
                   <span>{cat.slug}</span>
-                  <span className="text-xs text-slate-400">{cat.count}</span>
+                  <span className="text-xs text-[#767A73]">{cat.count}</span>
                 </Link>
                 {cat.subCategories.length > 0 && (
-                  <ul className="ml-3 space-y-0.5 border-l border-slate-200 pl-2.5 dark:border-slate-800">
+                  <ul className="ml-3 space-y-0.5 border-l border-[#E6DFD3] pl-2.5">
                     {cat.subCategories.map((sub) => {
                       const subSelected =
                         activeCategory === cat.slug &&
@@ -121,12 +119,12 @@ export function ProductsSidebar({ meta }: ProductsSidebarProps) {
                             className={cn(
                               "flex items-center justify-between rounded-md px-2 py-1 text-xs capitalize transition-colors",
                               subSelected
-                                ? "bg-emerald-50 font-semibold text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300"
-                                : "text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800",
+                                ? "bg-[#E3EFE7] font-semibold text-[#143A2A]"
+                                : "text-[#646862] hover:bg-[#EFEAE0]",
                             )}
                           >
                             <span>{sub.slug}</span>
-                            <span className="text-[11px] text-slate-400">
+                            <span className="text-[11px] text-[#767A73]">
                               {sub.count}
                             </span>
                           </Link>
@@ -142,8 +140,8 @@ export function ProductsSidebar({ meta }: ProductsSidebarProps) {
       </div>
 
       <div>
-        <h3 className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-          Brands
+        <h3 className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-[#767A73]">
+          Brand
         </h3>
         <div className="flex flex-wrap gap-1.5">
           {meta.brands.map((brand) => {
@@ -158,8 +156,8 @@ export function ProductsSidebar({ meta }: ProductsSidebarProps) {
                 className={cn(
                   "rounded-full border px-3 py-1 text-xs font-medium transition-colors",
                   selected
-                    ? "border-emerald-600 bg-emerald-600 text-white"
-                    : "border-slate-200 bg-white text-slate-700 hover:border-slate-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300",
+                    ? "border-[#143A2A] bg-[#143A2A] text-white"
+                    : "border-[#E6DFD3] bg-[#FAF7F2] text-[#575A55] hover:border-[#143A2A]",
                 )}
               >
                 {brand}
@@ -170,11 +168,11 @@ export function ProductsSidebar({ meta }: ProductsSidebarProps) {
       </div>
 
       <div>
-        <h3 className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+        <h3 className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-[#767A73]">
           Price Range ({formatPrice(meta.minPrice)} &ndash;{" "}
           {formatPrice(meta.maxPrice)})
         </h3>
-        <div className="space-y-1.5">
+        <div className="space-y-1">
           {PRICE_PRESETS.map((preset) => {
             const isSelected =
               activeMinPrice === preset.min && activeMaxPrice === preset.max;
@@ -189,12 +187,21 @@ export function ProductsSidebar({ meta }: ProductsSidebarProps) {
                   })
                 }
                 className={cn(
-                  "flex w-full items-center justify-between rounded-lg px-2.5 py-1.5 text-left text-xs font-medium transition-colors",
+                  "flex w-full items-center gap-2 rounded-lg px-2.5 py-1.5 text-left text-xs font-medium transition-colors",
                   isSelected
-                    ? "bg-emerald-50 font-semibold text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300"
-                    : "text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800",
+                    ? "bg-[#E3EFE7] font-semibold text-[#143A2A]"
+                    : "text-[#575A55] hover:bg-[#EFEAE0]",
                 )}
               >
+                <span
+                  aria-hidden="true"
+                  className={cn(
+                    "h-3 w-3 rounded-full border",
+                    isSelected
+                      ? "border-[#143A2A] bg-[#143A2A]"
+                      : "border-[#C7BEB0] bg-white",
+                  )}
+                />
                 <span>{preset.label}</span>
               </button>
             );
@@ -209,7 +216,7 @@ export function ProductsSidebar({ meta }: ProductsSidebarProps) {
       <button
         type="button"
         onClick={() => setMobileOpen((prev) => !prev)}
-        className="mb-4 flex w-full items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 lg:hidden dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100"
+        className="mb-4 flex w-full items-center justify-between rounded-xl border border-[#E6DFD3] bg-white px-4 py-2.5 text-sm font-semibold text-[#1A1D1B] lg:hidden"
       >
         <span>Filter Catalog</span>
         <span>{mobileOpen ? "Hide" : "Show"}</span>
@@ -217,7 +224,7 @@ export function ProductsSidebar({ meta }: ProductsSidebarProps) {
 
       <div
         className={cn(
-          "rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900/50",
+          "rounded-2xl border border-[#E6DFD3] bg-white p-5",
           mobileOpen ? "block" : "hidden lg:block",
         )}
       >

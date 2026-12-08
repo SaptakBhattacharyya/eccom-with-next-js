@@ -41,6 +41,26 @@ export function Navbar() {
         </Suspense>
 
         <div className="flex items-center gap-2.5">
+          <Link
+            href="/products"
+            aria-label="Search catalog"
+            className="hidden h-9 w-9 items-center justify-center rounded-full border border-[#E6DFD3] bg-white text-[#1A1D1B] transition-colors hover:border-[#143A2A] hover:text-[#143A2A] sm:inline-flex"
+          >
+            <svg
+              aria-hidden="true"
+              className="h-4 w-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              strokeWidth={2}
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.1 5.1a7.5 7.5 0 0011.55 11.55z"
+              />
+            </svg>
+          </Link>
           <CartBadge />
           <Suspense
             fallback={

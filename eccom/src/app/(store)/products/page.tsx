@@ -67,8 +67,8 @@ async function ProductsCatalogServer({
 
   return (
     <ClientSectionWrapper
-      title="Product Catalog"
-      subtitle="Server-paginated ISR (60s) with instant client-side refinement"
+      title="Our Products"
+      subtitle="Discover curated products handpicked for you."
     >
       <ProductsCatalogClient
         key={filterKey}

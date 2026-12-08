@@ -65,7 +65,7 @@ export function ProductsCatalogClient({
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-4 sm:flex-row sm:items-center sm:justify-between dark:border-slate-800 dark:bg-slate-900/60">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <form
           onSubmit={handleSearchSubmit}
           className="flex flex-1 items-center gap-2"
@@ -77,13 +77,13 @@ export function ProductsCatalogClient({
               setSearchInput(e.target.value);
               setQuickFilter(e.target.value);
             }}
-            placeholder="Search products, brands, or categories..."
+            placeholder="Search products..."
             aria-label="Search products"
-            className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2 text-sm text-slate-900 focus:border-emerald-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+            className="w-full rounded-full border border-[#E6DFD3] bg-white px-4 py-2.5 text-sm text-[#1A1D1B] placeholder:text-[#767A73] focus:border-[#143A2A] focus:outline-none"
           />
           <button
             type="submit"
-            className="shrink-0 rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-600 dark:bg-emerald-500 dark:text-slate-950"
+            className="shrink-0 rounded-full bg-[#1A1D1B] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#143A2A]"
           >
             Search
           </button>
@@ -92,9 +92,9 @@ export function ProductsCatalogClient({
         <div className="flex items-center gap-2">
           <label
             htmlFor="catalog-sort"
-            className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
+            className="text-xs font-medium text-[#646862]"
           >
-            Sort
+            Sort by:
           </label>
           <select
             id="catalog-sort"
@@ -107,7 +107,7 @@ export function ProductsCatalogClient({
                 sort: nextSort === "featured" ? null : nextSort,
               });
             }}
-            className="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+            className="rounded-full border border-[#E6DFD3] bg-white px-3.5 py-2 text-sm text-[#1A1D1B] focus:border-[#143A2A] focus:outline-none"
           >
             <option value="featured">Featured</option>
             <option value="price-asc">Price: Low to High</option>
@@ -171,8 +171,8 @@ export function ProductsCatalogClient({
                 href={buildPageHref(pageNum)}
                 className={
                   current
-                    ? "rounded-full bg-slate-900 px-3.5 py-2 text-xs font-bold text-white dark:bg-emerald-500 dark:text-slate-950"
-                    : "rounded-full border border-slate-200 px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                    ? "rounded-full bg-[#143A2A] px-3.5 py-2 text-xs font-bold text-white"
+                    : "rounded-full border border-[#E6DFD3] bg-white px-3.5 py-2 text-xs font-semibold text-[#575A55] hover:border-[#143A2A]"
                 }
               >
                 {pageNum}

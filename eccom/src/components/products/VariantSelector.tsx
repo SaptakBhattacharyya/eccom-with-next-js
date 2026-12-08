@@ -22,9 +22,9 @@ export function VariantSelector({
     <div className="space-y-4">
       {variants.map((group) => (
         <div key={group.label}>
-          <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+          <p className="mb-2 text-xs font-semibold text-[#575A55]">
             {group.label}:{" "}
-            <span className="text-slate-900 dark:text-white">
+            <span className="font-bold text-[#1A1D1B]">
               {selected[group.label] ?? group.options[0]}
             </span>
           </p>
@@ -38,10 +38,10 @@ export function VariantSelector({
                   type="button"
                   onClick={() => onSelect(group.label, option)}
                   className={cn(
-                    "rounded-xl border px-3.5 py-2 text-xs font-medium transition-colors",
+                    "rounded-full border px-4 py-1.5 text-xs font-medium transition-colors",
                     active
-                      ? "border-emerald-600 bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300"
-                      : "border-slate-200 bg-white text-slate-700 hover:border-slate-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300",
+                      ? "border-[#143A2A] bg-[#E3EFE7] font-semibold text-[#143A2A]"
+                      : "border-[#E6DFD3] bg-white text-[#575A55] hover:border-[#143A2A]/50",
                   )}
                 >
                   {option}

@@ -38,10 +38,10 @@ export function NavbarNavClient() {
               key={link.href}
               href={link.href}
               className={cn(
-                "rounded-lg px-3.5 py-2 text-sm font-medium transition-colors",
+                "rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors",
                 active
-                  ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300"
-                  : "text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white",
+                  ? "bg-[#E3EFE7] font-semibold text-[#143A2A]"
+                  : "text-[#575A55] hover:bg-[#EFEAE0] hover:text-[#1A1D1B]",
               )}
             >
               {link.label}
@@ -82,7 +82,7 @@ export function NavbarNavClient() {
       </button>
 
       {mobileOpen && (
-        <div className="absolute inset-x-0 top-16 z-50 border-b border-slate-200 bg-white px-4 py-3 shadow-lg md:hidden dark:border-slate-800 dark:bg-slate-950">
+        <div className="absolute inset-x-0 top-16 z-50 border-b border-[#E6DFD3] bg-[#FAF7F2] px-4 py-3 shadow-lg md:hidden">
           <nav aria-label="Mobile navigation" className="flex flex-col gap-1">
             {STORE_LINKS.map((link) => {
               const active = isLinkActive(pathname, link.href);
